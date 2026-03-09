@@ -1,0 +1,15 @@
+h1{
+    color: palevioletred;
+    text-align: center;
+    font-family: cursive;
+}
+body{
+    background-color: rgb(248, 202, 209);
+    font-size: 15pt;
+}
+h2{
+    color: rgb(207, 129, 155);
+    font-family: cursive;
+}
+p {font-size: 18pt;
+color: rgb(170, 110, 161);}
